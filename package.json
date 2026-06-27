@@ -1,0 +1,27 @@
+{
+  "name": "automated-news-digest-generator",
+  "version": "1.0.0",
+  "description": "A command-line tool that fetches top news headlines, deduplicates them, and generates a daily HTML digest using Singleton and Builder design patterns.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --testPathPattern=tests/"
+  },
+  "keywords": [
+    "news",
+    "digest",
+    "cli",
+    "singleton",
+    "builder",
+    "design-patterns"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
